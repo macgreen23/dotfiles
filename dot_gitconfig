@@ -1,0 +1,17 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = Mikhalib Green
+	email = mikhalibgreen@gmail.com
+	signingkey = /home/mac/.ssh/id_ed25519.pub
+[credential]
+	helper = "!f() { /home/mac/.vscode-server/bin/f6cfa2ea2403534de03f069bdf160d06451ed282/node /tmp/vscode-remote-containers-95c63121-73f4-4ec0-b6b2-84da5169ad01.js git-credential-helper $*; }; f"
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[core]
+	editor = vim
